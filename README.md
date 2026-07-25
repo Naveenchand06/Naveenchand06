@@ -1,46 +1,60 @@
 <p float="center">
     <img src="https://raw.githubusercontent.com/Naveenchand06/naveenchand06/master/hello_nc.gif"  style="margin: 10px 10px 10px 10px; border-radius: 10px;">
 
-<h1 align="center">Hi 👋, I'm Naveenchand</h1>
-<h4 align="center"> Bridging Code and Cloud as a DevSecOps Engineer, specializing in Secure, Automated, and Scalable Cloud-Native Solutions.</h4>
+<h1 align="center">Hi, I'm Naveenchand 👋</h1>
+<h3 align="center">DevSecOps & Cloud Platform Engineer - securing, scaling, and observing cloud-native infrastructure end-to-end</h3>
 
-<h6 align="center">DevOps 🌐 | Open Source 📂 </h6>
-
-<p align="left"> <a href="https://twitter.com/naveenchand0606" target="blank"><img src="https://img.shields.io/twitter/follow/naveenchand0606?logo=twitter&style=for-the-badge" alt="naveenchand0606" /></a> </p>
-
-- 🔭 I’m currently working with **Go, Kubernetes, Docker, AWS, GCP, GitHub Actions, Helm**
-
-- 👯 I’m looking to collaborate on **Kubernetes, Docker, Cloud, Go**
-
-- 👨‍💻 All of my projects are available at [https://bio.link/naveenchand](https://bio.link/naveenchand)
-
-- 💬 Ask me about **Docker, Kubernetes, Cloud**
-
-- 📫 How to reach me **naveenchand0606@gmail.com**
-
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/naveenchand0606" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="naveenchand0606" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/naveenchand06" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="naveenchand06" height="30" width="40" /></a>
-<a href="https://hashnode.com/@naveenchand" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="@naveenchand" height="30" width="40" /></a>
-<a href="https://medium.com/@naveenchand0606" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@naveenchand0606" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/naveenchand06/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://naveenchand06.hashnode.dev/"><img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white"></a>
+  <a href="https://www.youtube.com/channel/UCmquUVBQgIN445S-rqDep9A"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pugjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+---
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/naveenchand"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="naveenchand" /></a></p><br><br>
+### ⚙️ What I do
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=naveenchand06&show_icons=true&locale=en&layout=compact" alt="naveenchand06" /></p>
+**Cloud & Infrastructure** - I design and operate multi-cloud environments (AWS, GCP, Azure) with Terraform and GitOps (Argo CD), run production Kubernetes, and automate CI/CD pipelines end-to-end.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=naveenchand06&show_icons=true&locale=en" alt="naveenchand06" /></p>
+**Security, code to infra** - SAST, SCA, SBOM generation, container image scanning, and network security hardening, embedded directly into the pipeline rather than bolted on afterward.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=naveenchand06&" alt="naveenchand06" /></p>
+**Observability** - I build observability from scratch using open standards like **OpenTelemetry** and **SigNoz**, alongside ELK and Prometheus/Grafana, turning raw telemetry into dashboards engineers and business stakeholders can both use.
+
+**Compliance** - Hands-on experience supporting **SOC 2** and **ISO 27001** audit programs, building infrastructure that's audit-ready by design.
+
+**Systems depth** - A software development background, means I understand how code actually behaves at the CPU/memory level - which shapes how I design and secure the platforms that run it.
+
+---
+
+### 🌱 Open source
+
+Contributor to the **Terraform Google Provider** and **Ente**.
+
+---
+
+### 🛠️ Core stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=kubernetes,docker,aws,gcp,azure,terraform,githubactions,python,go,grafana,prometheus,elasticsearch,nodejs,linux,git" />
+</p>
+
+---
+
+### 📍 Open to
+
+DevOps / Cloud / Platform Engineering / SRE roles across **Europe** - visa sponsorship required.
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Naveenchand06&show_icons=true&theme=default&hide_border=true&count_private=true" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Naveenchand06&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naveenchand06&layout=compact&hide_border=true" height="150"/>
+</p>
+
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=light)
