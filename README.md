@@ -22,7 +22,7 @@
 
 **Compliance** - Hands-on experience supporting **SOC 2** and **ISO 27001** audit programs, building infrastructure that's audit-ready by design.
 
-**Systems depth** - A software development background, means I understand how code actually behaves at the CPU/memory level - which shapes how I design and secure the platforms that run it.
+**Systems depth** - A software development background means I understand how code actually behaves at the CPU/memory level which shapes how I design and secure the platforms that run it.
 
 ---
 
@@ -34,7 +34,7 @@ Contributor to the **Terraform Google Provider** and **Ente**.
 
 ### 🛠️ Core stack
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=kubernetes,docker,aws,gcp,azure,terraform,githubactions,python,go,grafana,prometheus,elasticsearch,nodejs,linux,git" />
 </p>
 
@@ -42,20 +42,12 @@ Contributor to the **Terraform Google Provider** and **Ente**.
 
 ### 📍 Open to
 
-DevOps / Cloud / Platform Engineering / SRE roles across **Europe** - visa sponsorship required.
+DevOps / Cloud / Platform Engineering / SRE roles across **Europe** (Netherlands, Germany, Ireland, and beyond) - visa sponsorship required.
 
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Naveenchand06&show_icons=true&theme=default&hide_border=true&count_private=true" height="165"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Naveenchand06&hide_border=true" height="165"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naveenchand06&layout=compact&hide_border=true" height="150"/>
-</p>
-
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=light)
 
