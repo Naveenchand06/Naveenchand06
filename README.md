@@ -26,7 +26,7 @@ Size it, diagnose it, secure it.
 
 ### What I do
 
-**Cloud & Infrastructure** - Multi-cloud platforms on AWS, GCP and Azure with Terraform and GitOps (Argo CD), production Kubernetes, and CI/CD pipelines automated end to end.
+**Cloud & Infrastructure** - Multi-cloud platforms on AWS, GCP and Azure with Terraform and GitOps (Argo CD), and production Kubernetes with secure CI/CD gates.
 
 **Security, code to infra** - SAST, SCA, SBOM generation, container image scanning and network hardening, embedded in the pipeline rather than bolted on afterward. Hands-on SOC 2 and ISO 27001 audit support.
 
@@ -40,8 +40,8 @@ Size it, diagnose it, secure it.
 
 ### Open source
 
-- **Terraform Google Cloud Storage module** - Proposed improvements (PR #433)
-- **Ente Photos** - Bug fix, merged
+- **[Terraform Google Cloud Storage module](https://github.com/terraform-google-modules/terraform-google-cloud-storage/pull/433)** - Proposed improvements (PR #433)
+- **[Ente Photos](https://github.com/ente/ente/pull/132)** - Bug fix, merged
 - **GirlScript Summer of Code 2024** - Mentor
 
 ---
