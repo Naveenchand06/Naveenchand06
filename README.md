@@ -52,6 +52,8 @@ Size it, diagnose it, secure it.
   <img src="https://skillicons.dev/icons?i=kubernetes,docker,aws,gcp,azure,terraform,githubactions,python,go,grafana,prometheus,elasticsearch,linux,git" alt="Core stack">
 </p>
 
+<p align="center">Argo CD · Helm · Linkerd · Gateway API · Kong · vLLM · llm-d</p>
+
 ---
 
 ### Open to
